@@ -133,8 +133,8 @@ body.ready .hero-panel img { transform: scale(1); }
 .heard .names h3 { width: 100%; margin: 0; font-weight: 500; font-size: 1.6rem; letter-spacing: -.02em; color: #555; }
 .heard .names span { font-family: Georgia, "Times New Roman", serif; font-size: 1.15rem; color: #8d8b86; white-space: nowrap; }
 .watch { position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 16 / 10; background: #000; }
-.watch video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; opacity: .85; }
-.watch span { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); background: rgba(255,255,255,.22); backdrop-filter: blur(8px); color: var(--white); padding: 12px 22px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+.watch video { width: 100%; height: 100%; object-fit: cover; object-position: 50% 48%; opacity: .9; }
+.watch span { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); background: rgba(255,255,255,.22); backdrop-filter: blur(8px); color: var(--white); padding: 12px 22px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
 
 /* ---------- Video reviews ---------- */
 .results-head { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; margin-bottom: 44px; }
