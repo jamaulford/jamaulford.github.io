@@ -1,6 +1,19 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jamaulford.com/sitemap.xml
+User-agent: GPTBot
+Allow: /
 
-# Live since November 25, 2026.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://jamaulford.com/sitemap.xml
